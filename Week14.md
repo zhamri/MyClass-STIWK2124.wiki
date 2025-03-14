@@ -4,11 +4,13 @@
 1. Deploying web applications on cloud (AWS, DigitalOcean, Vercel, Netlify)
 1. Logging and monitoring (Prometheus, Grafana, ELK stack)
 
-## What is DevOps
+## What is DevOps?
 
-DevOps is a set of practices, tools, and cultural philosophies that integrates software development (Dev) and IT operations (Ops) to improve software delivery's efficiency, speed, and reliability. 
+> DevOps is a set of practices, tools, and cultural philosophies that integrate software development (Dev) and IT operations (Ops) to improve software delivery's efficiency, speed, and reliability. 
 
-DevOps aims __to shorten the software development lifecycle__ while ensuring continuous integration (CI), continuous delivery (CD), and high software quality.
+>DevOps aims __to shorten the software development lifecycle__ while ensuring continuous integration (CI), continuous delivery (CD), and high software quality.
+
+>DevOps is widely used in modern software development to improve agility, reliability, and efficiency in delivering high-quality applications.
 
 ## Key Principles of DevOps:
 * __Collaboration__: Encouraging close cooperation between development and operations teams.
@@ -36,4 +38,5 @@ DevOps aims __to shorten the software development lifecycle__ while ensuring con
 * __Containerization & Orchestration__: Docker, Kubernetes
 * __Monitoring & Logging__: Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana)
 
-DevOps is widely used in modern software development to improve agility, reliability, and efficiency in delivering high-quality applications.
+## Videos
+1. [How I would Become a DevOps Engineer (If I was a Beginner)](https://youtu.be/pU0_3B7eVJY?si=vqb2JPksnngrT3a6)
