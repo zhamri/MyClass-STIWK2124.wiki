@@ -1,4 +1,4 @@
-# Week 14: DevOps and Deployment Strategies
+# DevOps and Deployment Strategies
 1. DevOps practices in web engineering
 1. Infrastructure as Code (Terraform, AWS CloudFormation)
 1. Deploying web applications on cloud (AWS, Azure, GCP, DigitalOcean)
